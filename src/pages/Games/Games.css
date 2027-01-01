@@ -1,0 +1,177 @@
+.games-page-container {
+    min-height: 100vh;
+    background-image: url("/images/home/background4.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 40px 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+}
+
+/* =======================
+   TOP SECTION
+======================= */
+
+.game-page-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    padding: 15px;
+    background-color: #1c1437;
+    border-radius: 8px;
+}
+
+/* =======================
+   CATEGORY CAROUSEL
+======================= */
+
+.category-wrapper {
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 10px;
+}
+
+.category-list {
+    display: flex;
+    gap: 10px;
+}
+
+.category-button {
+    padding: 6px 14px;
+    border-radius: 18px;
+    border: 1px solid #444;
+
+    background-color: #2a1f55;
+    color: white;
+
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: 0.2s ease;
+}
+
+.category-button:hover {
+    background-color: #3b2c75;
+}
+
+.active-category {
+    background-color: #00bcd4;
+    color: black;
+    border-color: #00bcd4;
+}
+
+.category-nav {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.category-nav:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+/* =======================
+   SEARCH BAR
+======================= */
+
+.game-page-searchbar {
+    height: 36px;
+    width: 220px;
+
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.game-page-searchbar i {
+    position: absolute;
+    left: 10px;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.game-page-searchbar input {
+    height: 100%;
+    width: 100%;
+
+    padding: 0 10px 0 30px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    color: black;
+    font-size: 0.9rem;
+}
+
+/* =======================
+   SORT
+======================= */
+
+.sort-section {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.sort-button {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background-color: #1c1437;
+    color: white;
+    cursor: pointer;
+}
+
+.sort-button:hover {
+    background-color: #2a1f55;
+}
+
+.active-sort {
+    background-color: #ffcc00;
+    color: black;
+}
+
+/* =======================
+   GRID
+======================= */
+
+.game-page-gamesgrid {
+    width: 100%;
+    display: grid;
+    gap: 40px;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    place-items: center;
+    margin-top: 20px;
+}
+
+/* =======================
+   PAGINATION
+======================= */
+
+.home-page-pagejumpbuttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.pagejumpbutton {
+    height: 32px;
+    width: 32px;
+    background-color: #ddd;
+    border: 2px solid #1c1437;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.active-page {
+    background-color: #1c1437;
+    color: white;
+}
